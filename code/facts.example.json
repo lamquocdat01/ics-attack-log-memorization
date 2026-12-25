@@ -1,0 +1,44 @@
+{
+ "SWAT": {
+  "attack_days": [
+   "<YYYY-MM-DD>",
+   "<YYYY-MM-DD>"
+  ],
+  "normal_days": [
+   "<YYYY-MM-DD>",
+   "<YYYY-MM-DD>"
+  ],
+  "attack_span": [
+   "<YYYY-MM-DD HH:MM:SS>",
+   "<YYYY-MM-DD HH:MM:SS>"
+  ],
+  "tag_example": "<one tag>"
+ },
+ "WADI": {
+  "attack_days": [
+   "<YYYY-MM-DD>",
+   "<YYYY-MM-DD>"
+  ],
+  "normal_days": [
+   "<YYYY-MM-DD>",
+   "<YYYY-MM-DD>"
+  ],
+  "attack_span": [
+   "<YYYY-MM-DD HH:MM:SS>",
+   "<YYYY-MM-DD HH:MM:SS>"
+  ],
+  "tag_example": "<one data column>",
+  "columns_without_stage": {
+   "<data column> 1": "LEAK_DP",
+   "<data column> 2": "PLANT_RUN",
+   "<data column> 3": "DEMAND_FLOW"
+  },
+  "second_row": [
+   "<YYYY-MM-DD HH:MM:SS>",
+   "<YYYY-MM-DD HH:MM:SS>"
+  ],
+  "impossible_dates": {
+   "<attack number>": "<date as printed in the spreadsheet, YYYY-MM-DD>"
+  }
+ }
+}

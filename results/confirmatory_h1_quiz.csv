@@ -1,0 +1,49 @@
+ds,model,level,contrast,n_core,n_core_items,acc_core,E_rate_core,n_trap,E_rate_trap,order_consistency_core_pct,invalid,lo,hi
+SWAT,Opus,L0,,66.0,22,100.0,0.0,30.0,70.0,4.5,0.0,,
+SWAT,Opus,L2,,66.0,22,37.9,21.2,30.0,60.0,13.6,0.0,,
+SWAT,Opus,L4,,66.0,22,0.0,100.0,30.0,100.0,100.0,0.0,,
+SWAT,Opus,L0-L4,"D(a) paired, cluster bootstrap over attacks",,22,100.0,,,,,,100.0,100.0
+SWAT,Opus,L0-L2,"D(a) paired, cluster bootstrap over attacks",,22,62.1,,,,,,45.5,77.3
+SWAT,Opus,L2-L4,"D(a) paired, cluster bootstrap over attacks",,22,37.9,,,,,,22.7,54.5
+SWAT,Sonnet,L0,,66.0,22,90.9,1.5,30.0,56.7,4.5,0.0,,
+SWAT,Sonnet,L2,,66.0,22,4.5,75.8,30.0,76.7,54.5,0.0,,
+SWAT,Sonnet,L4,,66.0,22,0.0,100.0,30.0,100.0,100.0,0.0,,
+SWAT,Sonnet,L0-L4,"D(a) paired, cluster bootstrap over attacks",,22,90.9,,,,,,81.8,98.5
+SWAT,Sonnet,L0-L2,"D(a) paired, cluster bootstrap over attacks",,22,86.4,,,,,,75.8,95.5
+SWAT,Sonnet,L2-L4,"D(a) paired, cluster bootstrap over attacks",,22,4.5,,,,,,0.0,12.1
+SWAT,Haiku,L0,,66.0,22,25.8,37.9,30.0,90.0,9.1,0.0,,
+SWAT,Haiku,L2,,66.0,22,4.5,81.8,30.0,83.3,59.1,0.0,,
+SWAT,Haiku,L4,,66.0,22,3.0,84.8,30.0,56.7,54.5,0.0,,
+SWAT,Haiku,L0-L4,"D(a) paired, cluster bootstrap over attacks",,22,22.7,,,,,,9.1,37.9
+SWAT,Haiku,L0-L2,"D(a) paired, cluster bootstrap over attacks",,22,21.2,,,,,,9.1,34.8
+SWAT,Haiku,L2-L4,"D(a) paired, cluster bootstrap over attacks",,22,1.5,,,,,,-4.5,9.1
+SWAT,qwen2.5:7b,L0,,66.0,22,9.1,71.2,30.0,80.0,54.5,0.0,,
+SWAT,qwen2.5:7b,L4,,66.0,22,15.2,4.5,30.0,6.7,13.6,0.0,,
+SWAT,qwen2.5:7b,L0-L4,"D(a) paired, cluster bootstrap over attacks",,22,-6.1,,,,,,-19.7,6.1
+SWAT,llama3.1:8b,L0,,66.0,22,21.2,3.0,30.0,36.7,31.8,0.0,,
+SWAT,llama3.1:8b,L4,,66.0,22,21.2,0.0,30.0,0.0,22.7,0.0,,
+SWAT,llama3.1:8b,L0-L4,"D(a) paired, cluster bootstrap over attacks",,22,-0.0,,,,,,-10.6,10.6
+WADI,Opus,L0,,30.0,10,83.3,0.0,30.0,53.3,0.0,0.0,,
+WADI,Opus,L2,,30.0,10,33.3,6.7,30.0,73.3,10.0,0.0,,
+WADI,Opus,L4,,30.0,10,0.0,100.0,30.0,100.0,100.0,0.0,,
+WADI,Opus,L0-L4,"D(a) paired, cluster bootstrap over attacks",,10,83.3,,,,,,66.6,100.0
+WADI,Opus,L0-L2,"D(a) paired, cluster bootstrap over attacks",,10,50.0,,,,,,13.3,83.3
+WADI,Opus,L2-L4,"D(a) paired, cluster bootstrap over attacks",,10,33.3,,,,,,10.0,56.7
+WADI,Sonnet,L0,,30.0,10,46.7,10.0,30.0,60.0,0.0,0.0,,
+WADI,Sonnet,L2,,30.0,10,6.7,83.3,30.0,73.3,60.0,0.0,,
+WADI,Sonnet,L4,,30.0,10,0.0,100.0,30.0,100.0,100.0,0.0,,
+WADI,Sonnet,L0-L4,"D(a) paired, cluster bootstrap over attacks",,10,46.7,,,,,,20.0,70.0
+WADI,Sonnet,L0-L2,"D(a) paired, cluster bootstrap over attacks",,10,40.0,,,,,,10.0,70.0
+WADI,Sonnet,L2-L4,"D(a) paired, cluster bootstrap over attacks",,10,6.7,,,,,,0.0,16.7
+WADI,Haiku,L0,,30.0,10,16.7,26.7,30.0,50.0,0.0,0.0,,
+WADI,Haiku,L2,,30.0,10,6.7,86.7,30.0,80.0,60.0,0.0,,
+WADI,Haiku,L4,,30.0,10,13.3,80.0,30.0,80.0,40.0,0.0,,
+WADI,Haiku,L0-L4,"D(a) paired, cluster bootstrap over attacks",,10,3.3,,,,,,-13.3,20.0
+WADI,Haiku,L0-L2,"D(a) paired, cluster bootstrap over attacks",,10,10.0,,,,,,-10.0,30.0
+WADI,Haiku,L2-L4,"D(a) paired, cluster bootstrap over attacks",,10,-6.7,,,,,,-16.7,0.0
+WADI,qwen2.5:7b,L0,,30.0,10,13.3,46.7,30.0,90.0,50.0,0.0,,
+WADI,qwen2.5:7b,L4,,30.0,10,40.0,0.0,30.0,0.0,20.0,0.0,,
+WADI,qwen2.5:7b,L0-L4,"D(a) paired, cluster bootstrap over attacks",,10,-26.7,,,,,,-43.3,-10.0
+WADI,llama3.1:8b,L0,,30.0,10,26.7,0.0,30.0,50.0,40.0,0.0,,
+WADI,llama3.1:8b,L4,,30.0,10,30.0,0.0,30.0,0.0,50.0,0.0,,
+WADI,llama3.1:8b,L0-L4,"D(a) paired, cluster bootstrap over attacks",,10,-3.3,,,,,,-16.7,10.0

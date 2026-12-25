@@ -1,0 +1,717 @@
+[
+[
+"calls_p2",
+"BATADAL",
+"enum",
+"claude-opus-5-5",
+{
+"2026-12-07": 30
+}
+],
+[
+"calls_p2",
+"BATADAL",
+"enum",
+"claude-sonnet-5-5",
+{
+"2026-12-07": 30
+}
+],
+[
+"calls_p2",
+"BATADAL",
+"h1a",
+"claude-haiku-5-5",
+{
+"2026-12-07": 15
+}
+],
+[
+"calls_p2",
+"BATADAL",
+"h1a",
+"claude-opus-5-5",
+{
+"2026-12-07": 15
+}
+],
+[
+"calls_p2",
+"BATADAL",
+"h1a",
+"claude-sonnet-5-5",
+{
+"2026-12-07": 15
+}
+],
+[
+"calls_p2",
+"BATADAL",
+"h1b",
+"claude-haiku-5-5",
+{
+"2026-12-07": 15
+}
+],
+[
+"calls_p2",
+"BATADAL",
+"h1b",
+"claude-opus-5-5",
+{
+"2026-12-07": 15
+}
+],
+[
+"calls_p2",
+"BATADAL",
+"h1b",
+"claude-sonnet-5-5",
+{
+"2026-12-07": 15
+}
+],
+[
+"calls_p2",
+"BATADAL",
+"i",
+"claude-opus-5-5",
+{
+"2026-12-14": 25
+}
+],
+[
+"calls_p2",
+"BATADAL",
+"ident",
+"claude-opus-5-5",
+{
+"2026-12-07": 75
+}
+],
+[
+"calls_p2",
+"BATADAL",
+"ident",
+"claude-sonnet-5-5",
+{
+"2026-12-07": 75
+}
+],
+[
+"calls_p2",
+"BATADAL",
+"k2pt",
+"claude-opus-5-5",
+{
+"2026-12-14": 184,
+"2026-12-15": 266
+}
+],
+[
+"calls_p2",
+"BATADAL",
+"k2pt",
+"claude-sonnet-5-5",
+{
+"2026-12-15": 476
+}
+],
+[
+"calls_p2",
+"BATADAL",
+"quiz",
+"claude-haiku-5-5",
+{
+"2026-12-14": 216
+}
+],
+[
+"calls_p2",
+"BATADAL",
+"quiz",
+"claude-opus-5-5",
+{
+"2026-12-14": 216
+}
+],
+[
+"calls_p2",
+"BATADAL",
+"quiz",
+"claude-sonnet-5-5",
+{
+"2026-12-14": 216
+}
+],
+[
+"calls_p2",
+"BATADAL",
+"w",
+"claude-opus-5-5",
+{
+"2026-12-07": 767,
+"2026-12-14": 433
+}
+],
+[
+"calls_p2",
+"FAKE",
+"fake",
+"claude-haiku-5-5",
+{
+"2026-12-07": 45
+}
+],
+[
+"calls_p2",
+"FAKE",
+"fake",
+"claude-opus-5-5",
+{
+"2026-12-07": 45
+}
+],
+[
+"calls_p2",
+"FAKE",
+"fake",
+"claude-sonnet-5-5",
+{
+"2026-12-07": 45
+}
+],
+[
+"calls_p2",
+"HAI",
+"enum",
+"claude-opus-5-5",
+{
+"2026-12-07": 30
+}
+],
+[
+"calls_p2",
+"HAI",
+"enum",
+"claude-sonnet-5-5",
+{
+"2026-12-07": 30
+}
+],
+[
+"calls_p2",
+"HAI",
+"h1a",
+"claude-haiku-5-5",
+{
+"2026-12-07": 15
+}
+],
+[
+"calls_p2",
+"HAI",
+"h1a",
+"claude-opus-5-5",
+{
+"2026-12-07": 15
+}
+],
+[
+"calls_p2",
+"HAI",
+"h1a",
+"claude-sonnet-5-5",
+{
+"2026-12-07": 15
+}
+],
+[
+"calls_p2",
+"HAI",
+"h1b",
+"claude-haiku-5-5",
+{
+"2026-12-07": 15
+}
+],
+[
+"calls_p2",
+"HAI",
+"h1b",
+"claude-opus-5-5",
+{
+"2026-12-07": 15
+}
+],
+[
+"calls_p2",
+"HAI",
+"h1b",
+"claude-sonnet-5-5",
+{
+"2026-12-07": 15
+}
+],
+[
+"calls_p2",
+"HAI",
+"i",
+"claude-opus-5-5",
+{
+"2026-12-14": 25
+}
+],
+[
+"calls_p2",
+"HAI",
+"ident",
+"claude-opus-5-5",
+{
+"2026-12-07": 75
+}
+],
+[
+"calls_p2",
+"HAI",
+"ident",
+"claude-sonnet-5-5",
+{
+"2026-12-07": 75
+}
+],
+[
+"calls_p2",
+"HAI",
+"quiz",
+"claude-haiku-5-5",
+{
+"2026-12-14": 263
+}
+],
+[
+"calls_p2",
+"HAI",
+"quiz",
+"claude-opus-5-5",
+{
+"2026-12-14": 261
+}
+],
+[
+"calls_p2",
+"HAI",
+"quiz",
+"claude-sonnet-5-5",
+{
+"2026-12-14": 261
+}
+],
+[
+"calls_p2",
+"HAI",
+"w",
+"claude-opus-5-5",
+{
+"2026-12-14": 900
+}
+],
+[
+"calls_p2b",
+"BATADAL",
+"h1a",
+"claude-haiku-5-5",
+{
+"2026-12-22": 15
+}
+],
+[
+"calls_p2b",
+"BATADAL",
+"h1a",
+"claude-opus-5-5",
+{
+"2026-12-22": 15
+}
+],
+[
+"calls_p2b",
+"BATADAL",
+"h1a",
+"claude-sonnet-5-5",
+{
+"2026-12-22": 15
+}
+],
+[
+"calls_p2b",
+"BATADAL",
+"ident",
+"claude-opus-5-5",
+{
+"2026-12-22": 30
+}
+],
+[
+"calls_p2b",
+"BATADAL",
+"ident",
+"claude-sonnet-5-5",
+{
+"2026-12-22": 30
+}
+],
+[
+"calls_p2b",
+"HAI",
+"h1a",
+"claude-haiku-5-5",
+{
+"2026-12-22": 15
+}
+],
+[
+"calls_p2b",
+"HAI",
+"h1a",
+"claude-opus-5-5",
+{
+"2026-12-22": 15
+}
+],
+[
+"calls_p2b",
+"HAI",
+"h1a",
+"claude-sonnet-5-5",
+{
+"2026-12-22": 15
+}
+],
+[
+"calls_p2b",
+"HAI",
+"ident",
+"claude-opus-5-5",
+{
+"2026-12-22": 30
+}
+],
+[
+"calls_p2b",
+"HAI",
+"ident",
+"claude-sonnet-5-5",
+{
+"2026-12-22": 30
+}
+],
+[
+"calls_p2b",
+"SWAT",
+"enum",
+"claude-opus-5-5",
+{
+"2026-12-20": 30
+}
+],
+[
+"calls_p2b",
+"SWAT",
+"enum",
+"claude-sonnet-5-5",
+{
+"2026-12-20": 30
+}
+],
+[
+"calls_p2b",
+"SWAT",
+"h1a",
+"claude-haiku-5-5",
+{
+"2026-12-20": 15
+}
+],
+[
+"calls_p2b",
+"SWAT",
+"h1a",
+"claude-opus-5-5",
+{
+"2026-12-20": 15
+}
+],
+[
+"calls_p2b",
+"SWAT",
+"h1a",
+"claude-sonnet-5-5",
+{
+"2026-12-20": 15
+}
+],
+[
+"calls_p2b",
+"SWAT",
+"h1b",
+"claude-haiku-5-5",
+{
+"2026-12-20": 15
+}
+],
+[
+"calls_p2b",
+"SWAT",
+"h1b",
+"claude-opus-5-5",
+{
+"2026-12-20": 15
+}
+],
+[
+"calls_p2b",
+"SWAT",
+"h1b",
+"claude-sonnet-5-5",
+{
+"2026-12-20": 15
+}
+],
+[
+"calls_p2b",
+"SWAT",
+"i",
+"claude-opus-5-5",
+{
+"2026-12-20": 25
+}
+],
+[
+"calls_p2b",
+"SWAT",
+"ident",
+"claude-opus-5-5",
+{
+"2026-12-20": 75
+}
+],
+[
+"calls_p2b",
+"SWAT",
+"ident",
+"claude-sonnet-5-5",
+{
+"2026-12-20": 75
+}
+],
+[
+"calls_p2b",
+"SWAT",
+"k2pt",
+"claude-opus-5-5",
+{
+"2026-12-21": 738
+}
+],
+[
+"calls_p2b",
+"SWAT",
+"k2pt",
+"claude-sonnet-5-5",
+{
+"2026-12-21": 738
+}
+],
+[
+"calls_p2b",
+"SWAT",
+"quiz",
+"claude-haiku-5-5",
+{
+"2026-12-21": 288
+}
+],
+[
+"calls_p2b",
+"SWAT",
+"quiz",
+"claude-opus-5-5",
+{
+"2026-12-20": 275,
+"2026-12-21": 13
+}
+],
+[
+"calls_p2b",
+"SWAT",
+"quiz",
+"claude-sonnet-5-5",
+{
+"2026-12-21": 288
+}
+],
+[
+"calls_p2b",
+"SWAT",
+"w",
+"claude-opus-5-5",
+{
+"2026-12-20": 2400
+}
+],
+[
+"calls_p2b",
+"WADI",
+"enum",
+"claude-opus-5-5",
+{
+"2026-12-21": 30
+}
+],
+[
+"calls_p2b",
+"WADI",
+"enum",
+"claude-sonnet-5-5",
+{
+"2026-12-21": 30
+}
+],
+[
+"calls_p2b",
+"WADI",
+"h1a",
+"claude-haiku-5-5",
+{
+"2026-12-21": 15
+}
+],
+[
+"calls_p2b",
+"WADI",
+"h1a",
+"claude-opus-5-5",
+{
+"2026-12-21": 15
+}
+],
+[
+"calls_p2b",
+"WADI",
+"h1a",
+"claude-sonnet-5-5",
+{
+"2026-12-21": 15
+}
+],
+[
+"calls_p2b",
+"WADI",
+"h1b",
+"claude-haiku-5-5",
+{
+"2026-12-21": 15
+}
+],
+[
+"calls_p2b",
+"WADI",
+"h1b",
+"claude-opus-5-5",
+{
+"2026-12-21": 15
+}
+],
+[
+"calls_p2b",
+"WADI",
+"h1b",
+"claude-sonnet-5-5",
+{
+"2026-12-21": 15
+}
+],
+[
+"calls_p2b",
+"WADI",
+"i",
+"claude-opus-5-5",
+{
+"2026-12-22": 25
+}
+],
+[
+"calls_p2b",
+"WADI",
+"ident",
+"claude-opus-5-5",
+{
+"2026-12-21": 75
+}
+],
+[
+"calls_p2b",
+"WADI",
+"ident",
+"claude-sonnet-5-5",
+{
+"2026-12-21": 75
+}
+],
+[
+"calls_p2b",
+"WADI",
+"k2pt",
+"claude-opus-5-5",
+{
+"2026-12-22": 270
+}
+],
+[
+"calls_p2b",
+"WADI",
+"k2pt",
+"claude-sonnet-5-5",
+{
+"2026-12-22": 270
+}
+],
+[
+"calls_p2b",
+"WADI",
+"quiz",
+"claude-haiku-5-5",
+{
+"2026-12-22": 180
+}
+],
+[
+"calls_p2b",
+"WADI",
+"quiz",
+"claude-opus-5-5",
+{
+"2026-12-22": 180
+}
+],
+[
+"calls_p2b",
+"WADI",
+"quiz",
+"claude-sonnet-5-5",
+{
+"2026-12-22": 180
+}
+],
+[
+"calls_p2b",
+"WADI",
+"w",
+"claude-opus-5-5",
+{
+"2026-12-21": 635,
+"2026-12-22": 565
+}
+]
+]
